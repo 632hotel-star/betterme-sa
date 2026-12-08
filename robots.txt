@@ -1,0 +1,3 @@
+# betterme.fitness moved to https://betterme.sa (2026-12-08). Every page here sends visitors to the same path there.
+User-agent: *
+Allow: /
